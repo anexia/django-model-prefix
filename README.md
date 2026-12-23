@@ -59,3 +59,9 @@ This can be also used in order to disable the global prefix for a specific model
 class Meta:
     db_prefix = None
 ```
+
+## Migrations
+
+The `db_prefix` of a model is written to the migration that creates the model. Adding or changing it later is not
+detected by `makemigrations`. For an existing model, rename the table and add `db_prefix` to the `options` of its
+`CreateModel` operation manually.
