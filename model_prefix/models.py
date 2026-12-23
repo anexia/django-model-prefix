@@ -2,7 +2,7 @@ from django.conf import settings
 from django.db.models import options
 from django.db.models.signals import class_prepared, pre_init
 
-options.DEFAULT_NAMES = options.DEFAULT_NAMES + ('db_prefix',)
+options.DEFAULT_NAMES = options.DEFAULT_NAMES + ("db_prefix",)
 
 
 def model_prefix(sender, **kwargs):
@@ -10,7 +10,7 @@ def model_prefix(sender, **kwargs):
     prefix = getattr(settings, "DB_PREFIX", None)
 
     # Model defined prefix
-    if hasattr(sender._meta, 'db_prefix'):
+    if hasattr(sender._meta, "db_prefix"):
         prefix = sender._meta.db_prefix
 
     if prefix and not sender._meta.db_table.startswith(prefix):
