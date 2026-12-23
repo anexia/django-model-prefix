@@ -14,6 +14,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Moved the package metadata from `setup.py` to `pyproject.toml`
 
+### Fixed
+- `db_prefix` of a model is missing in generated migrations, so the table is created with the global prefix (#9)
+
 ### Removed
 - Support for Python 3.9
 - Support for Django 4.2, 5.0 and 5.1

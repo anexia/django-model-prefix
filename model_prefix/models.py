@@ -1,8 +1,13 @@
 from django.conf import settings
+from django.db.migrations import state
 from django.db.models import options
 from django.db.models.signals import class_prepared, pre_init
 
 options.DEFAULT_NAMES = options.DEFAULT_NAMES + ("db_prefix",)
+
+# The migration state has its own reference to the default names, which may have been imported before the line above
+# was executed (e.g. by `django.contrib.contenttypes`). Without this, migrations would not contain the `db_prefix`.
+state.DEFAULT_NAMES = options.DEFAULT_NAMES
 
 
 def model_prefix(sender, **kwargs):
