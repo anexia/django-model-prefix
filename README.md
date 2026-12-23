@@ -1,6 +1,6 @@
 # Django Model Prefix
 [![PyPI](https://badge.fury.io/py/django-model-prefix.svg)](https://pypi.org/project/django-model-prefix/)
-[![Test Status](https://github.com/anexia/django-model-prefix/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/anexia/django-model-prefix/actions/workflows/tests.yml)
+[![Test Status](https://github.com/anexia/django-model-prefix/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/anexia/django-model-prefix/actions/workflows/test.yml)
 [![Codecov](https://codecov.io/gh/anexia/django-model-prefix/branch/main/graph/badge.svg)](https://codecov.io/gh/anexia/django-model-prefix)
 
 A Django package that adds a global or model based database table prefix
@@ -9,10 +9,11 @@ A Django package that adds a global or model based database table prefix
 
 This library should be compatible with the latest Django. For reference, here is a matrix showing the tested compatibility.
 
-| django-model-prefix Version | Django Versions | Python     |
-|-----------------------------|-----------------|------------|
-| 1.1                         | 4.2, 5.0, 5.1   | 3.9 - 3.13 |
-| 1.0                         | 3.2, 4.0, 4.1   | 3.7 - 3.10 |
+| django-model-prefix Version | Django Versions | Python      |
+|-----------------------------|-----------------|-------------|
+| 1.2                         | 5.2, 6.0        | 3.10 - 3.14 |
+| 1.1                         | 4.2, 5.0, 5.1   | 3.9 - 3.13  |
+| 1.0                         | 3.2, 4.0, 4.1   | 3.7 - 3.10  |
 
 
 # Installation

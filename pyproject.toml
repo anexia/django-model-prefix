@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "django-model-prefix"
 dynamic = ["version"]
-description = "Custom prefix for Django model primary keys."
+description = "A Django package that adds a global or model based database table prefix."
 readme = "README.md"
 requires-python = ">=3.10"
 license = {file = "LICENSE"}
