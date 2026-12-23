@@ -51,7 +51,7 @@ jobs:
           # run tests with coverage
           coverage run \
             --source='./model_prefix' \
-            manage.py test
+            manage.py test testapp
           coverage xml
 
       - name: Upload coverage to Codecov
